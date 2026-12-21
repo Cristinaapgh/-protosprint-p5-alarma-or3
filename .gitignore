@@ -1,0 +1,22 @@
+#--- Simulacion (se regenera)---
+sim/*
+!sim/.gitkeep
+*.raw
+*.log
+*.out
+# ---Magic: extraccion y temporales ---
+*.ext
+*.sim
+*.nodes
+*.res.ext
+mag/*.spice
+!mag/.gitkeep
+# ---KLayout: corridas de DRC ---
+drc_run_*/
+*.lyrdb
+# --- Respaldos y sistema ---
+*~
+*.bak
+*.swp
+.DS_store
+__pycache__/
